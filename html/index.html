@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SUPERMARKET BILLING UI</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet" />
+
+  <!--Toast CSS-->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jquery-toast-plugin/1.3.2/jquery.toast.min.css">
+
+  <!-- Select2 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <!-- Main Navbar -->
+  <nav class="navbar navbar-expand-lg main-navbar">
+    <div class="container-fluid px-4">
+      <a class="navbar-brand" href="#">SUPERMARKET BILLING</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Sub Navbar -->
+  <nav class="navbar sub-navbar px-4 d-flex align-items-center">
+    <ul class="nav align-items-center mb-0">
+      <li class="nav-item">
+        <a class="nav-link active" href="#">BILLING SCREEN</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="inventory.html">INVENTORY</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="vendor_management.html">VENDOR MANAGEMENT</a>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- Outer container -->
+  <div class="outer-container py-4">
+    <div class="container my-4 bg-white shadow rounded p-4">
+      <h2 class="mb-4 text-center">Supermarket Billing</h2>
+
+      <!-- Customer Contact -->
+      <div class="row justify-content-center mb-4">
+        <div class="col-md-8">
+          <h4>Customer Contact</h4>
+          <form id="customerContactForm" class="row g-3">
+            <div class="col-md-6 mb-3">
+              <label class="form-label" for="phone">Mobile Number</label>
+              <input id="phone" type="tel" class="form-control" placeholder="Mobile" required />
+              <div class="error-message text-danger small"></div>
+            </div>
+            <div class="col-md-6 mb-3">
+              <label class="form-label" for="email">Email</label>
+              <input id="email" type="email" class="form-control" placeholder="Eg: user@gmail.com" required />
+              <div class="error-message text-danger small"></div>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- Product Selection -->
+      <div class="row justify-content-center">
+        <div class="col-md-8">
+          <form id="billingForm" class="row g-3 align-items-center">
+            <div class="col-md-6">
+              <label for="product" class="form-label">Select Product</label>
+              <select class="form-select" id="product" required style="width: 100%">
+                <option value="" data-price="0">-- Select Product --</option>
+              </select>
+            </div>
+            <div class="col-md-3">
+              <label for="price" class="form-label">Unit Price (₹)</label>
+              <input type="text" class="form-control" id="price" readonly value="₹0.00" />
+            </div>
+            <div class="col-md-3">
+              <label for="quantity" class="form-label">Quantity</label>
+              <input type="number" class="form-control" id="quantity" min="1" value="1" required />
+            </div>
+            <div class="col-md-3 d-flex align-items-end">
+              <button type="submit" class="btn btn-success w-100">
+                <i class="bi bi-cart-plus"></i> Add to Cart
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <!-- Cart Table -->
+      <div class="row justify-content-center mt-4">
+        <div class="col-md-8">
+          <div class="table-responsive shadow-sm rounded bg-white p-3">
+            <table class="table table-bordered align-middle mb-0" id="cartTable">
+              <thead class="table-success">
+                <tr>
+                  <th>Product</th>
+                  <th>Quantity</th>
+                  <th>Unit Price (₹)</th>
+                  <th>Subtotal (₹)</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+              <tfoot>
+                <tr>
+                  <td colspan="3" class="text-end fw-bold">Total</td>
+                  <td id="totalAmount" class="fw-bold">₹0.00</td>
+                  <td></td>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+
+          <!-- Buttons -->
+          <div class="d-flex justify-content-end gap-2 mt-3">
+            <button id="cancelBtn" class="btn btn-danger">
+              <i class="bi bi-x-circle"></i> Cancel
+            </button>
+            <button id="printBtn" class="btn btn-primary">
+              <i class="bi bi-printer"></i> Print Bill
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap js -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <!--Jquery js-->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+  <!--Select2 js-->
+  <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+
+  <!--Toast js-->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-toast-plugin/1.3.2/jquery.toast.min.js"></script>
+
+  <!--custom js-->
+  <script src = "../js/index.js"></script>
+  
+</body>
+</html>

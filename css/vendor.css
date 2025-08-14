@@ -1,0 +1,52 @@
+body {
+    background-color: #f8f9fa;
+}
+
+.main-navbar {
+    background-color: #314329;
+}
+
+.main-navbar .navbar-brand {
+    color: white;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.sub-navbar {
+    background-color: #49603f;
+    color: white;
+    min-height: 48px;
+}
+
+.sub-navbar .nav-link {
+    color: #d9e4c5;
+    font-weight: 600;
+}
+
+.sub-navbar .nav-link:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+.login-btn {
+    background-color: #314329;
+}
+
+table thead th {
+    background-color: #d9e4c5 !important;
+    color: #314329;      
+    font-weight: 600;
+}
+
+table, th, td {
+    border: 1px solid #ddd;
+}
+
+.outer-container {
+    background-color: #f8f9fa;
+    min-height: 40vh;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+

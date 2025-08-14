@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Inventory Update</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet" />
+
+  <!-- Select2 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css" rel="stylesheet" />
+
+  <!-- Custom CSS -->
+  <link href="../css/inventory.css" rel="stylesheet" />
+</head>
+<body>
+  <!-- Main Navbar -->
+  <nav class="navbar navbar-expand-lg main-navbar">
+    <div class="container-fluid px-4">
+      <a class="navbar-brand" href="index.html">SUPERMARKET BILLING</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Sub Navbar -->
+  <nav class="navbar sub-navbar px-4 d-flex align-items-center">
+    <ul class="nav align-items-center mb-0">
+      <li class="nav-item">
+        <a class="nav-link" href="index.html">BILLING SCREEN</a>
+      </li>
+      <li class="nav-item">
+        <a class="nav-link" href="vendor_management.html">VENDOR MANAGEMENT</a>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- Main Container -->
+  <div class="container my-4">
+    <h2>Inventory Update</h2>
+
+    <h3>Current Stock Levels</h3>
+    <div class="table-responsive shadow-sm rounded bg-white p-1 mb-2">
+      <table class="table table-bordered align-middle mb-0" id="stockTable">
+        <thead class="table-success">
+          <tr>
+            <th>Product</th>
+            <th>Category</th>
+            <th>Current Stock</th>
+            <th>Reorder Threshold</th>
+            <th>Unit Price</th>
+            <th class="text-end">Actions</th>
+          </tr>
+        </thead>
+        <tbody>
+          <!-- Stock rows inserted by JS -->
+        </tbody>
+      </table>
+    </div>
+  <div class="container">
+    <h2 class="mb-4">Stock Management</h2>
+
+    <!-- Add Stock Form -->
+    <form id="stockForm" class="row g-3 mb-4">
+      <div class="col-md-3">
+        <label class="form-label">Product</label>
+        <input type="text" id="productName" class="form-control" placeholder="Enter product" required>
+      </div>
+      <div class="col-md-3">
+        <label class="form-label">Category</label>
+        <input type="text" id="category" class="form-control" placeholder="Enter category" required>
+      </div>
+      <div class="col-md-2">
+        <label class="form-label">Current Stock</label>
+        <input type="number" id="currentStock" class="form-control" min="0" required>
+      </div>
+      <div class="col-md-2">
+        <label class="form-label">Reorder Threshold</label>
+        <input type="number" id="reorderThreshold" class="form-control" min="0" required>
+      </div>
+      <div class="col-md-2">
+        <label class="form-label">Unit Price</label>
+        <input type="number" id="unitPrice" class="form-control" min="0" required>
+      </div>
+      <div class="col-md-2 d-flex align-items-end">
+        <button type="submit" class="btn btn-primary w-100">Add Stock</button>
+      </div>
+    </form>
+  </div>
+
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- jQuery CDN -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+  <!-- Select2 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
+
+  <!-- Custom JS -->
+  <script src="../js/inventory.js"></script>
+</body>
+</html>

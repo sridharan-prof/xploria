@@ -167,3 +167,4 @@ $(function () {
     // Initial render
     renderTable();
 });
+

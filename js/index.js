@@ -220,3 +220,4 @@ $(document).ready(() => {
   // Initial render
   renderCart();
 });
+

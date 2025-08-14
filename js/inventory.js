@@ -100,3 +100,4 @@ function renderStock() {
   // Initial render
   renderStock();
 });
+
